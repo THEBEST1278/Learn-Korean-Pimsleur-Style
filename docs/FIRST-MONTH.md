@@ -29,14 +29,14 @@ anyone who likes to see the road ahead. About 15 to 30 minutes a day.
 
 ## Week 4: everyday life, and reading
 
-- Units 23 to 30: the city, manners, reactions, home, problems, opinions, work, describing things.
+- Units 23 to 31: the city, faith, manners, reactions, home, problems, opinions, work, describing things.
 - **Letters › Sound changes:** why *감사합니다* is said *gam-sa-ham-ni-da*.
 - **Letters › Read:** read the phrases you already know by ear, in Hangul.
 - Keep the daily Words session even on busy days: a short review beats a skipped day.
 
 ## After the first month
 
-A2 (Units 31 to 36) teaches the past (*갔어요*, *먹었어요*), plans (*갈 거예요*), what is happening now
+A2 (Units 32 to 37) teaches the past (*갔어요*, *먹었어요*), plans (*갈 거예요*), what is happening now
 (*하고 있어요*), comparing (*서울보다 커요*) and how to tell a story, all by ear. And learn a song:
 *곰 세 마리*, which every child in Korea knows, or *아리랑*.
 

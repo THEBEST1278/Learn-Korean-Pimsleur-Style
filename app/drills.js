@@ -30,6 +30,7 @@ window.SENTENCES = [
   S('health', ['배가 너무 아파요.', 'My stomach really hurts.'], ['병원 어디예요?', 'Where is the hospital?'], ['아이가 열이 나요.', 'The child has a fever.'], ['이 약 좋아요?', 'Is this medicine good?']),
   S('phone', ['전화번호 있어요?', 'Do you have the phone number?'], ['카톡 보내 주세요.', 'Send me a KakaoTalk.'], ['지금 잘 들려요.', 'I can hear you well now.'], ['내일 전화할게요.', "I'll call you tomorrow."]),
   S('city', ['우체국은 은행 옆에 있어요.', 'The post office is next to the bank.'], ['공원에서 만나요.', "Let's meet in the park."], ['식당이 어디 있어요?', 'Where is there a restaurant?'], ['삼 번 출구에서 기다려요.', "I'm waiting at exit three."]),
+  S('faith', ['우리 엄마는 기독교인이에요.', 'My mum is a Christian.'], ['매일 기도해요.', 'I pray every day.'], ['성경 있어요?', 'Do you have a Bible?'], ['교회는 은행 옆에 있어요.', 'The church is next to the bank.']),
   S('manners', ['오늘 수고하셨습니다!', 'Thank you for your hard work today!'], ['내일 또 오세요!', 'Come again tomorrow!'], ['네, 먹었어요. 맛있었어요.', 'Yes, I ate. It was delicious.'], ['선생님, 감사합니다!', 'Teacher, thank you!']),
   S('reactions', ['진짜요? 대박!', 'Really? Amazing!'], ['아, 아쉽네요.', "Oh, that's a shame."], ['맞아요, 맞아요.', "That's right, that's right."], ['어떡해요! 비가 와요!', "Oh no! It's raining!"]),
   S('home', ['창문 좀 열어 주세요.', 'Please open the window.'], ['문 좀 닫아 주세요.', 'Please close the door.'], ['열 시에 자요.', 'I go to bed at ten.'], ['집에 아무도 없어요.', "There's nobody at home."]),

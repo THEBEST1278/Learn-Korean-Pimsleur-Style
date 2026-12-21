@@ -1,6 +1,6 @@
 # Phrases to record: male voice
 
-For a man: these are the forms a man says. 0 of 1005 recorded so far.
+For a man: these are the forms a man says. 0 of 1040 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -744,7 +744,47 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `51ff1d49e6` | 은행 옆에 있는 편의점이요. | eun-haeng yeo-pe in-neun pyeo-ni-jeo-mi-yo. | conversation: The convenience store next to the bank. |  |
 | `6381b98774` | 아, 거기 알아요. 금방 갈게요! | a, geo-gi a-ra-yo. geum-bang gal-kke-yo! | conversation: Oh, I know it. I'll be right there! |  |
 
-## Unit 24 · Korean manners
+## Unit 24 · Faith
+
+| File name | Korean | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `68da5de3bd` | 하나님 | ha-na-nim | God |  |
+| `a878bc12d8` | 하느님 | ha-neu-nim | example in the note for: God |  |
+| `91a8190f4b` | 예수님 | ye-su-nim | Jesus |  |
+| `ba901a12f3` | 님 | nim | example in the note for: Jesus |  |
+| `8b604706f1` | 성경 | seong-gyeong | the Bible |  |
+| `1adf8ec45d` | 일요일에 교회에 가요. | i-ryo-i-re gyo-hoe-e ga-yo. | on Sunday I go to church |  |
+| `02eafa85ee` | 교회에 가요. | gyo-hoe-e ga-yo. | part of: on Sunday I go to church |  |
+| `136d421299` | 성당 | seong-dang | example in the note for: on Sunday I go to church |  |
+| `1d9e476742` | 저는 기독교인이에요. | jeo-neun gi-dok-kkyo-i-ni-e-yo. | I'm a Christian |  |
+| `d8d6a036e6` | 기독교인이에요. | gi-dok-kkyo-i-ni-e-yo. | part of: I'm a Christian |  |
+| `93a79946a2` | 기독교 | gi-dok-kkyo | example in the note for: I'm a Christian |  |
+| `a3c8e0a0b6` | 인 | in | example in the note for: I'm a Christian |  |
+| `2aaeba2611` | 하나님을 믿어요. | ha-na-ni-meul mi-deo-yo. | I believe in God |  |
+| `f0d1addc6c` | 믿어요. | mi-deo-yo. | part of: I believe in God |  |
+| `9deb3701c8` | 믿어요 | mi-deo-yo | example in the note for: I believe in God |  |
+| `6cd703a93c` | 기도해요. | gi-do-hae-yo. | I pray |  |
+| `60e5706a07` | 기도할게요. | gi-do-hal-kke-yo. | I'll pray for you |  |
+| `0f0a13103c` | 하나님은 당신을 사랑하십니다. | ha-na-ni-meun dang-shi-neul sa-rang-ha-shim-ni-da. | God loves you |  |
+| `cb87273e46` | 당신을 사랑하십니다. | dang-shi-neul sa-rang-ha-shim-ni-da. | part of: God loves you |  |
+| `f573fb3999` | 사랑하십니다 | sa-rang-ha-shim-ni-da | example in the note for: God loves you |  |
+| `fa1acba12b` | 당신 | dang-shin | example in the note for: God loves you |  |
+| `e3dc76a397` | 하나님, 감사합니다. | ha-na-nim, gam-sa-ham-ni-da. | thank you, God |  |
+| `627410e783` | 축복합니다. | chuk-ppo-kam-ni-da. | God bless you |  |
+| `531d7f2279` | 축복 | chuk-ppok | example in the note for: God bless you |  |
+| `368ad8dee4` | 평화를 빕니다. | pyeong-hwa-reul bim-ni-da. | peace be with you |  |
+| `725d352d76` | 평화 | pyeong-hwa | example in the note for: peace be with you |  |
+| `0bce624894` | 아멘 | a-men | amen |  |
+| `9c58eae312` | 메리 크리스마스! | me-ri keu-ri-seu-ma-seu! | merry Christmas! |  |
+| `21a6371524` | 부처님 오신 날 | bu-cheo-nim o-shin nal | Buddha's Birthday |  |
+| `2ae7f951de` | 오신 날 | o-shin nal | part of: Buddha's Birthday |  |
+| `96be622418` | 들어가도 돼요? | deu-reo-ga-do dwae-yo? | may I go in? |  |
+| `85038e30d3` | 어디 가요? | eo-di ga-yo? | conversation: Where are you going? |  |
+| `ffa2ed72fb` | 교회에 가요. 일요일에 교회에 가요. | gyo-hoe-e ga-yo. i-ryo-i-re gyo-hoe-e ga-yo. | conversation: I'm going to church. On Sundays I go to church. |  |
+| `997baba5ef` | 아, 그래요? 우리 엄마가 아파요. | a, geu-rae-yo? u-ri eom-ma-ga a-pa-yo. | conversation: Oh, really? My mother is ill. |  |
+| `47ef3c88c3` | 괜찮을 거예요. 축복합니다! | gwaen-cha-neul kkeo-ye-yo. chuk-ppo-kam-ni-da! | conversation: It'll be all right. God bless you! |  |
+
+## Unit 25 · Korean manners
 
 | File name | Korean | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
@@ -769,7 +809,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `04c62f8bef` | 아니요, 아직이요. | a-ni-yo, a-ji-gi-yo. | conversation: No, not yet. |  |
 | `f4df961992` | 그럼 같이 먹어요. 제가 살게요. | geu-reom ga-chi meo-geo-yo. je-ga sal-kke-yo. | conversation: Then let's eat together. It's on me. |  |
 
-## Unit 25 · Reactions
+## Unit 26 · Reactions
 
 | File name | Korean | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
@@ -796,7 +836,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `ec005d6f8c` | 고마워요. 꼭 오세요! | go-ma-wo-yo. kkok o-se-yo! | conversation: Thanks. You must come! |  |
 | `0c09190c10` | 물론이죠! | mul-lo-ni-jo! | conversation: Of course! |  |
 
-## Unit 26 · At home
+## Unit 27 · At home
 
 | File name | Korean | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
@@ -827,7 +867,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `dc0a044948` | 고마워요. 뭐 마실래요? | go-ma-wo-yo. mwo ma-shil-lae-yo? | conversation: Thanks. What would you like to drink? |  |
 | `ae37a9da67` | 물 주세요. | mul ju-se-yo. | conversation: Water, please. |  |
 
-## Unit 27 · Problems
+## Unit 28 · Problems
 
 | File name | Korean | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
@@ -856,7 +896,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `2a4a3cdf4b` | 이거예요? | i-geo-ye-yo? | conversation: Is this it? |  |
 | `45dab6056e` | 네, 맞아요! 정말 감사합니다! | ne, ma-ja-yo! jeong-mal gam-sa-ham-ni-da! | conversation: Yes, that’s it! Thank you so much! |  |
 
-## Unit 28 · Opinions
+## Unit 29 · Opinions
 
 | File name | Korean | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
@@ -881,7 +921,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `31bca28690` | 음, 그런 것 같아요. | eum, geu-reon geot kka-ta-yo. | conversation: Hmm, I think so too. |  |
 | `f87943d092` | 다음엔 같이 코미디 봐요. | da-eu-men ga-chi ko-mi-di bwa-yo. | conversation: Next time let's watch a comedy together. |  |
 
-## Unit 29 · Work
+## Unit 30 · Work
 
 | File name | Korean | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
@@ -915,7 +955,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `d0f0fa653e` | 힘내세요! 수고하세요. | him-nae-se-yo! su-go-ha-se-yo. | conversation: Hang in there! Keep up the good work. |  |
 | `6eba6f5970` | 들어가세요! | deu-reo-ga-se-yo! | conversation: Have a good evening! |  |
 
-## Unit 30 · Describing things
+## Unit 31 · Describing things
 
 | File name | Korean | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
@@ -945,7 +985,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `ef597e5414` | 네, 잘생겼어요. 그런데 방이 좀 더러워요. | ne, jal-saeng-gyeo-sseo-yo. geu-reon-de bang-i jom deo-reo-wo-yo. | conversation: Yes, he is. But his room is a bit dirty. |  |
 | `ad3d9d511b` | 하하, 괜찮아요. | ha-ha, gwaen-cha-na-yo. | conversation: Ha ha, that’s all right. |  |
 
-## Unit 31 · What happened (the past)
+## Unit 32 · What happened (the past)
 
 | File name | Korean | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
@@ -975,7 +1015,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `ce8f196485` | 회를 먹었어요. 정말 맛있었어요. | hoe-reul meo-geo-sseo-yo. jeong-mal ma-shi-sseo-sseo-yo. | conversation: I ate raw fish. It was really delicious. |  |
 | `1667aaf7e6` | 부러워요! | bu-reo-wo-yo! | conversation: I'm jealous! |  |
 
-## Unit 32 · Plans
+## Unit 33 · Plans
 
 | File name | Korean | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
@@ -1004,7 +1044,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `a56692aebb` | 친구랑 갈 거예요. 같이 갈까요? | chin-gu-rang gal kkeo-ye-yo. ga-chi gal-kka-yo? | conversation: With a friend. Shall we go together? |  |
 | `36c0c0e864` | 좋아요! 제가 비행기표 알아볼게요. | jo-a-yo! je-ga bi-haeng-gi-pyo a-ra-bol-kke-yo. | conversation: Great! I'll look into the plane tickets. |  |
 
-## Unit 33 · Doing it now
+## Unit 34 · Doing it now
 
 | File name | Korean | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
@@ -1027,7 +1067,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `a3fb23f5db` | 거의 다 왔어요. 오 분이요. | geo-i da wa-sseo-yo. o bu-ni-yo. | conversation: I'm almost there. Five minutes. |  |
 | `3c16b92bd4` | 알겠어요. 카페에서 기다리고 있을게요. | al-ge-sseo-yo. ka-pe-e-seo gi-da-ri-go i-sseul-kke-yo. | conversation: OK. I'll be waiting in the café. |  |
 
-## Unit 34 · Comparing
+## Unit 35 · Comparing
 
 | File name | Korean | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
@@ -1052,7 +1092,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `675549980c` | 오만 원 더 비싸요. | o-man won deo bi-ssa-yo. | conversation: It's fifty thousand won more. |  |
 | `623767c5b6` | 음, 그럼 이걸로 할게요. | eum, geu-reom i-geol-lo hal-kke-yo. | conversation: Hmm, then I'll take this one. |  |
 
-## Unit 35 · And, but, because
+## Unit 36 · And, but, because
 
 | File name | Korean | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
@@ -1087,7 +1127,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `3f63d0338a` | 내일은 시간 있어요. 그런데 비가 오면 집에 있을 거예요. | nae-i-reun shi-gan i-sseo-yo. geu-reon-de bi-ga o-myeon ji-be i-sseul kkeo-ye-yo. | conversation: I'm free tomorrow. But if it rains, I'll stay at home. |  |
 | `333b8b7319` | 비가 와도 같이 먹어요! | bi-ga wa-do ga-chi meo-geo-yo! | conversation: Even if it rains, let's eat together! |  |
 
-## Unit 36 · Telling a story
+## Unit 37 · Telling a story
 
 | File name | Korean | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|

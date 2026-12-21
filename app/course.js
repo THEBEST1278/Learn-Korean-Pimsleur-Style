@@ -490,7 +490,28 @@ window.COURSE = {
       ],
     },
     {
-      key: 'manners', level: 'A1', title: 'Unit 24 · Korean manners',
+      key: 'faith', level: 'A1', title: 'Unit 24 · Faith',
+      items: [
+        I('god', 'God', '하나님', 'Said by Protestants: literally, the One. Catholics say [하느님], from the word for the sky.'),
+        I('jesus', 'Jesus', '예수님', '[님] is the respectful ending you know from [선생님].'),
+        I('bible', 'the Bible', '성경'),
+        I('church-sunday', 'on Sunday I go to church', '일요일에 교회에 가요.', 'Protestants go to [교회]. The Catholic church is [성당].', [['I go to church', '교회에 가요.']]),
+        I('christian', "I'm a Christian", '저는 기독교인이에요.', '[기독교] is Christianity, and [인] is a person.', [["I'm a Christian", '기독교인이에요.']]),
+        I('believe', 'I believe in God', '하나님을 믿어요.', '[믿어요] is believe, trust.', [['believe', '믿어요.']]),
+        I('pray', 'I pray', '기도해요.'),
+        I('pray-for-you', "I'll pray for you", '기도할게요.'),
+        I('god-loves', 'God loves you', '하나님은 당신을 사랑하십니다.', '[사랑하십니다] is loves, in the honoured form used for God. [당신] is a you for songs and sermons; in everyday talk Koreans use the name.', [['loves you', '당신을 사랑하십니다.']]),
+        I('thank-god', 'thank you, God', '하나님, 감사합니다.'),
+        I('god-bless', 'God bless you', '축복합니다.', 'Said between people at church. [축복] is a blessing.'),
+        I('peace-with-you', 'peace be with you', '평화를 빕니다.', 'What Catholics say to each other at Mass. [평화] is peace.'),
+        I('amen', 'amen', '아멘'),
+        I('merry-christmas', 'merry Christmas!', '메리 크리스마스!', 'A public holiday in Korea.'),
+        I('buddhas-birthday', "Buddha's Birthday", '부처님 오신 날', 'Literally: the day Buddha came. A holiday in spring, when paper lanterns hang in every temple.', [['the day he came', '오신 날']]),
+        I('may-i-enter', 'may I go in?', '들어가도 돼요?', 'Ask it at a church or a temple.'),
+      ],
+    },
+    {
+      key: 'manners', level: 'A1', title: 'Unit 25 · Korean manners',
       items: [
         I('ate-yet', 'have you eaten?', '밥 먹었어요?', 'An everyday greeting, like how are you: nobody expects a list of what you had.'),
         I('ate', "yes, I've eaten", '네, 먹었어요.'),
@@ -509,7 +530,7 @@ window.COURSE = {
       ],
     },
     {
-      key: 'reactions', level: 'A1', title: 'Unit 25 · Reactions',
+      key: 'reactions', level: 'A1', title: 'Unit 26 · Reactions',
       items: [
         I('really', 'really?', '진짜요?', 'Also [정말요?], a little more careful.'),
         I('wow', 'wow!', '와!'),
@@ -529,7 +550,7 @@ window.COURSE = {
       ],
     },
     {
-      key: 'home', level: 'A1', title: 'Unit 26 · At home',
+      key: 'home', level: 'A1', title: 'Unit 27 · At home',
       items: [
         I('house', 'a house; home', '집'),
         I('come-in', 'come in!', '들어오세요!'),
@@ -550,7 +571,7 @@ window.COURSE = {
       ],
     },
     {
-      key: 'problems', level: 'A1', title: 'Unit 27 · Problems',
+      key: 'problems', level: 'A1', title: 'Unit 28 · Problems',
       items: [
         I('problem', "there's a problem", '문제가 있어요.'),
         I('lost-phone', "I've lost my phone", '핸드폰을 잃어버렸어요.', '[핸드폰], a mobile phone: from hand phone.'),
@@ -570,7 +591,7 @@ window.COURSE = {
       ],
     },
     {
-      key: 'opinions', level: 'A1', title: 'Unit 28 · Opinions',
+      key: 'opinions', level: 'A1', title: 'Unit 29 · Opinions',
       items: [
         I('i-think', 'I think so', '그런 것 같아요.', '[-것 같아요], it seems: Korean softens most opinions with it.'),
         I('dont-think', "I don't think so", '아닌 것 같아요.'),
@@ -589,7 +610,7 @@ window.COURSE = {
       ],
     },
     {
-      key: 'work', level: 'A1', title: 'Unit 29 · Work',
+      key: 'work', level: 'A1', title: 'Unit 30 · Work',
       items: [
         I('go-work', "I'm going to work", '출근해요.', '[출근], going to work; [퇴근], leaving work.'),
         I('leave-work', "I'm leaving work", '퇴근해요.'),
@@ -608,7 +629,7 @@ window.COURSE = {
       ],
     },
     {
-      key: 'describing', level: 'A1', title: 'Unit 30 · Describing things',
+      key: 'describing', level: 'A1', title: 'Unit 31 · Describing things',
       items: [
         I('big', "it's big", '커요.'),
         I('small', "it's small", '작아요.'),
@@ -630,7 +651,7 @@ window.COURSE = {
       ],
     },
     {
-      key: 'past', level: 'A2', title: 'Unit 31 · What happened (the past)',
+      key: 'past', level: 'A2', title: 'Unit 32 · What happened (the past)',
       items: [
         I('went', 'I went', '갔어요.', 'The past adds [-었-] or [-았-]: [가요], I go; [갔어요], I went.'),
         I('ate-2', 'I ate', '먹었어요.'),
@@ -649,7 +670,7 @@ window.COURSE = {
       ],
     },
     {
-      key: 'future', level: 'A2', title: 'Unit 32 · Plans',
+      key: 'future', level: 'A2', title: 'Unit 33 · Plans',
       items: [
         I('will-go', "I'm going to go", '갈 거예요.', 'A verb, then [거예요]: I am going to. Said [갈 꺼예요].'),
         I('will-do', "I'm going to do it", '할 거예요.'),
@@ -668,7 +689,7 @@ window.COURSE = {
       ],
     },
     {
-      key: 'doing-now', level: 'A2', title: 'Unit 33 · Doing it now',
+      key: 'doing-now', level: 'A2', title: 'Unit 34 · Doing it now',
       items: [
         I('what-doing', 'what are you doing?', '뭐 하고 있어요?', '[-고 있어요], doing now.'),
         I('eating-now', "I'm eating", '먹고 있어요.'),
@@ -686,7 +707,7 @@ window.COURSE = {
       ],
     },
     {
-      key: 'comparing', level: 'A2', title: 'Unit 34 · Comparing',
+      key: 'comparing', level: 'A2', title: 'Unit 35 · Comparing',
       items: [
         I('more', 'more', '더'),
         I('less', 'less', '덜'),
@@ -705,7 +726,7 @@ window.COURSE = {
       ],
     },
     {
-      key: 'connectors', level: 'A2', title: 'Unit 35 · And, but, because',
+      key: 'connectors', level: 'A2', title: 'Unit 36 · And, but, because',
       items: [
         I('and', 'and', '그리고'),
         I('but', 'but', '그런데', 'Also, very often, by the way; and short, [근데].'),
@@ -724,7 +745,7 @@ window.COURSE = {
       ],
     },
     {
-      key: 'story', level: 'A2', title: 'Unit 36 · Telling a story',
+      key: 'story', level: 'A2', title: 'Unit 37 · Telling a story',
       items: [
         I('once-upon', 'once upon a time…', '옛날 옛날에…', 'How Korean tales begin: long, long ago.'),
         I('tiger', 'when tigers smoked', '호랑이 담배 피우던 시절에', 'The traditional opening: in the days when tigers smoked tobacco. Literally: a very, very long time ago.'),
