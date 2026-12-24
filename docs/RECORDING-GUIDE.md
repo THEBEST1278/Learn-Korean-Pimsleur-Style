@@ -36,8 +36,6 @@ How to sound best:
   over-pronounce: learners have a slow-speed setting already.
 - **Pronunciation:** say it as you naturally would; the guide under each phrase is only for learners.
   Where the guide is wrong (a dropped or kept a, a sound), say the word the right way and make a note (see step 5).
-- **A man's form:** where a phrase has a man's and a woman's form, the page shows the man's (मैं हिंदी
-  बोलता हूँ).
 - If a phrase sounds unnatural to you, record it the natural way anyway and make a note (see step 5).
 - Some short lines are pieces of longer phrases (meaning says "part of: …"). Say them as they would
   sound at the end of the full phrase.
