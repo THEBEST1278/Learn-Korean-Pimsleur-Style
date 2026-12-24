@@ -14,11 +14,11 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `4afa71ffb3` | 안녕 | an-nyeong | example in the note for: hello |  |
 | `36a105b89a` | 하세요 | ha-se-yo | example in the note for: hello |  |
 | `4a96ffc75b` | 안녕! | an-nyeong! | hi (to a friend) |  |
-| `f6cccee8f7` | 저는 민준이에요. | jeo-neun min-ju-ni-e-yo. | I'm {Minjun/Seoyeon} |  |
-| `affb982045` | 민준이에요. | min-ju-ni-e-yo. | part of: I'm {Minjun/Seoyeon} |  |
-| `34dbf9e963` | 저는 | jeo-neun | example in the note for: I'm {Minjun/Seoyeon} |  |
-| `42072be3da` | 저 | jeo | example in the note for: I'm {Minjun/Seoyeon} |  |
-| `d34bc087db` | 이에요 | i-e-yo | example in the note for: I'm {Minjun/Seoyeon} |  |
+| `f6cccee8f7` | 저는 민준이에요. | jeo-neun min-ju-ni-e-yo. | I'm Minjun |  |
+| `affb982045` | 민준이에요. | min-ju-ni-e-yo. | part of: I'm Minjun |  |
+| `34dbf9e963` | 저는 | jeo-neun | example in the note for: I'm Minjun |  |
+| `42072be3da` | 저 | jeo | example in the note for: I'm Minjun |  |
+| `d34bc087db` | 이에요 | i-e-yo | example in the note for: I'm Minjun |  |
 | `3cab15cd8a` | 이름이 뭐예요? | i-reu-mi mwo-ye-yo? | what's your name? |  |
 | `9aa18e5071` | 이름 | i-reum | example in the note for: what's your name? |  |
 | `75a8734274` | 뭐예요 | mwo-ye-yo | example in the note for: what's your name? |  |
@@ -45,7 +45,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `d79eba70db` | 주무세요 | ju-mu-se-yo | example in the note for: good night |  |
 | `b480354e55` | 잘 자 | jal ja | example in the note for: good night |  |
 | `eefe557dcd` | 잘 자! | jal ja! | good night (to a friend) |  |
-| `7cfd6c9b21` | 안녕하세요! 저는 민준이에요. | an-nyeong-ha-se-yo! jeo-neun min-ju-ni-e-yo. | conversation: Hello! I'm {Minjun/Seoyeon}. |  |
+| `7cfd6c9b21` | 안녕하세요! 저는 민준이에요. | an-nyeong-ha-se-yo! jeo-neun min-ju-ni-e-yo. | conversation: Hello! I'm Minjun. |  |
 | `600e332e0e` | 만나서 반가워요. 저는 지민이에요. | man-na-seo ban-ga-wo-yo. jeo-neun ji-mi-ni-e-yo. | conversation: Nice to meet you. I'm Jimin. |  |
 | `b7772e28c0` | 나중에 봐요! | na-jung-e bwa-yo! | conversation: See you later! |  |
 | `e0c01932b7` | 네, 안녕히 가세요! | ne, an-nyeong-hi ga-se-yo! | conversation: Yes, goodbye! |  |
@@ -428,7 +428,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 |---|---|---|---|---|
 | `62724686c2` | 예약했어요. | ye-ya-kae-sseo-yo. | I have a reservation |  |
 | `17f4b4781b` | 예약 | ye-yak | example in the note for: I have a reservation |  |
-| `5dad59de2d` | 민준 이름으로 예약했어요. | min-jun i-reu-meu-ro ye-ya-kae-sseo-yo. | it's under {Minjun/Seoyeon} |  |
+| `5dad59de2d` | 민준 이름으로 예약했어요. | min-jun i-reu-meu-ro ye-ya-kae-sseo-yo. | it's under Minjun |  |
 | `59ac13a19b` | 방 있어요? | bang i-sseo-yo? | do you have a room? |  |
 | `8ad094bafe` | 이틀이요. | i-teu-ri-yo. | for two nights |  |
 | `b7ea7c912c` | 이틀 | i-teul | example in the note for: for two nights |  |
@@ -445,7 +445,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `d317a67cad` | 체크아웃 몇 시예요? | che-keu-a-un myeot sshi-ye-yo? | what time is check-out? |  |
 | `997c426641` | 짐 좀 맡아 주세요. | jim jom ma-ta ju-se-yo. | can you keep my luggage? |  |
 | `60ed3ef5f7` | 방 청소해 주세요. | bang cheong-so-hae ju-se-yo. | please clean the room |  |
-| `0ce4bb7bd0` | 안녕하세요. 민준 이름으로 예약했어요. | an-nyeong-ha-se-yo. min-jun i-reu-meu-ro ye-ya-kae-sseo-yo. | conversation: Hello. I have a reservation under {Minjun/Seoyeon}. |  |
+| `0ce4bb7bd0` | 안녕하세요. 민준 이름으로 예약했어요. | an-nyeong-ha-se-yo. min-jun i-reu-meu-ro ye-ya-kae-sseo-yo. | conversation: Hello. I have a reservation under Minjun. |  |
 | `304b77840b` | 네, 이틀 맞으세요? | ne, i-teul ma-jeu-se-yo? | conversation: Yes, two nights, is that right? |  |
 | `8cbb5b62b5` | 네. 조식 포함이에요? | ne. jo-shik po-ha-mi-e-yo? | conversation: Yes. Is breakfast included? |  |
 | `64172adc14` | 네, 일곱 시부터예요. 방은 오 층이에요. | ne, il-gop sshi-bu-teo-ye-yo. bang-eun o cheung-i-e-yo. | conversation: Yes, from seven. The room is on the fifth floor. |  |
@@ -505,7 +505,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `efbbdff419` | 네 명이에요. | ne myeong-i-e-yo. | we're four |  |
 | `361ea22541` | 이건 우리 가족이에요. | i-geon u-ri ga-jo-gi-e-yo. | conversation: This is my family. |  |
 | `194c31d199` | 네 명이에요. 엄마, 아빠, 오빠, 그리고 저. | ne myeong-i-e-yo. eom-ma, a-ppa, o-ppa, geu-ri-go jeo. | conversation: Four. Mum, dad, my older brother, and me. |  |
-| `89da696046` | 서연 씨는요? | seo-yeon sshi-neun-nyo? | conversation: And you, {>Minjun/Seoyeon}? |  |
+| `89da696046` | 서연 씨는요? | seo-yeon sshi-neun-nyo? | conversation: And you, Seoyeon? |  |
 | `d8d867b6b7` | 저는 동생이 하나 있어요. | jeo-neun dong-saeng-i ha-na i-sseo-yo. | conversation: I have one younger brother or sister. |  |
 | `116251aa2c` | 아, 그렇구나. | a, geu-reo-ku-na. | conversation: Oh, I see. |  |
 
@@ -713,7 +713,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `3a56b63fe6` | 지금 통화하기 어려워요. | ji-geum tong-hwa-ha-gi eo-ryeo-wo-yo. | I can't talk now |  |
 | `bd21abde07` | 잘못 거셨어요. | jal-mot kkeo-sheo-sseo-yo. | you have the wrong number |  |
 | `df8f7f948c` | 네, 들어가세요. | ne, deu-reo-ga-se-yo. | bye (on the phone) |  |
-| `7aaa92d473` | 여보세요, 서연 씨 맞아요? | yeo-bo-se-yo, seo-yeon sshi ma-ja-yo? | conversation: Hello, is that {>Minjun/Seoyeon}? |  |
+| `7aaa92d473` | 여보세요, 서연 씨 맞아요? | yeo-bo-se-yo, seo-yeon sshi ma-ja-yo? | conversation: Hello, is that Seoyeon? |  |
 | `cff1a8b01a` | 네, 맞아요. 누구세요? | ne, ma-ja-yo. nu-gu-se-yo? | conversation: Yes, it is. Who is calling? |  |
 | `7e8d1264a5` | 저 하은이에요. 잘 들려요? | jeo ha-eu-ni-e-yo. jal deul-lyeo-yo? | conversation: It's me, Haeun. Can you hear me? |  |
 | `fbc4ca1d32` | 잘 안 들려요. 나중에 전화할게요. | jal an deul-lyeo-yo. na-jung-e jeon-hwa-hal-kke-yo. | conversation: I can't hear you well. I'll call you later. |  |
@@ -804,7 +804,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `b193cf3c3f` | 제가 따라 드릴게요. | je-ga tta-ra deu-ril-kke-yo. | let me pour for you |  |
 | `89cc04c56f` | 신발 벗어 주세요. | shin-bal beo-seo ju-se-yo. | please take off your shoes |  |
 | `a4dd79c56e` | 안녕하세요. 오늘부터 같이 일하네요. | an-nyeong-ha-se-yo. o-neul-bu-teo ga-chi il-ha-ne-yo. | conversation: Hello. We're working together from today. |  |
-| `a8ee1cd102` | 네, 안녕하세요. 저는 민준이에요. 잘 부탁드립니다. | ne, an-nyeong-ha-se-yo. jeo-neun min-ju-ni-e-yo. jal bu-tak-tteu-rim-ni-da. | conversation: Yes, hello. I'm {Minjun/Seoyeon}. I'm in your hands. |  |
+| `a8ee1cd102` | 네, 안녕하세요. 저는 민준이에요. 잘 부탁드립니다. | ne, an-nyeong-ha-se-yo. jeo-neun min-ju-ni-e-yo. jal bu-tak-tteu-rim-ni-da. | conversation: Yes, hello. I'm Minjun. I'm in your hands. |  |
 | `4667f64169` | 점심 먹었어요? | jeom-shim meo-geo-sseo-yo? | conversation: Have you had lunch? |  |
 | `04c62f8bef` | 아니요, 아직이요. | a-ni-yo, a-ji-gi-yo. | conversation: No, not yet. |  |
 | `f4df961992` | 그럼 같이 먹어요. 제가 살게요. | geu-reom ga-chi meo-geo-yo. je-ga sal-kke-yo. | conversation: Then let's eat together. It's on me. |  |
