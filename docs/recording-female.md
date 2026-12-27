@@ -1,6 +1,6 @@
 # Phrases to record: female voice
 
-For a woman: these are the forms a woman says. 0 of 1040 recorded so far.
+For a woman: these are the forms a woman says. 0 of 1067 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -1235,3 +1235,35 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `50d36272c7` | 압 | ap | name of 압 (letter) |  |
 | `30c7307a42` | 앙 | ang | name of 앙 (letter) |  |
 | `89ee069631` | 강 | gang | example for 앙: a river |  |
+
+## Short texts
+
+| File name | Korean | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `46ebdaeae2` | 영업 중 | yeong-eop jjung | Signs in town: Open |  |
+| `0231e6c837` | 오늘 휴무 | o-neul hyu-mu | Signs in town: Closed today |  |
+| `05e007ab8b` | 출구 | chul-gu | Signs in town: Exit |  |
+| `4490710c03` | 서른 살이에요. 선생님이에요. | seo-reun sa-ri-e-yo. seon-saeng-ni-mi-e-yo. | Seoyeon introduces herself: I'm thirty, and I'm a teacher. |  |
+| `bb91981d66` | 결혼했어요. 아이가 두 명 있어요. | gyeol-hon-hae-sseo-yo. a-i-ga du myeong i-sseo-yo. | Seoyeon introduces herself: I'm married and I have two children. |  |
+| `29ed62cd6b` | 시장에 가 주세요. | shi-jang-e ga ju-se-yo. | A shopping list: Please go to the market. |  |
+| `8775583502` | 빵하고 우유하고 계란이 필요해요. | ppang-ha-go u-yu-ha-go gye-ra-ni pi-ryo-hae-yo. | A shopping list: We need bread, milk and eggs. |  |
+| `4a5b8eb5aa` | 그리고 토마토 일 킬로요. | geu-ri-go to-ma-to il kil-lo-yo. | A shopping list: And a kilo of tomatoes. |  |
+| `ba6fa7df2b` | 생선은 사지 마세요. 너무 비싸요. | saeng-seo-neun sa-ji ma-se-yo. neo-mu bi-ssa-yo. | A shopping list: Don't buy fish: it's too expensive. |  |
+| `c060575810` | 고마워요! 저녁에 봐요. | go-ma-wo-yo! jeo-nyeo-ge bwa-yo. | A shopping list: Thank you! See you this evening. |  |
+| `20f3ad5be9` | 안녕하세요! 지금 부산에 있어요. | an-nyeong-ha-se-yo! ji-geum bu-sa-ne i-sseo-yo. | A message from Busan: Hi! I'm in Busan now. |  |
+| `edcea09025` | 여기는 처음이에요. 정말 예뻐요. | yeo-gi-neun cheo-eu-mi-e-yo. jeong-mal ye-ppeo-yo. | A message from Busan: This is my first time here, and it's very beautiful. |  |
+| `42ccedf578` | 어제 박물관에 갔어요. | eo-je bang-mul-gwa-ne ga-sseo-yo. | A message from Busan: Yesterday I went to the museum. |  |
+| `de5f7cad66` | 음식이 정말 맛있어요. 그리고 싸요. | eum-shi-gi jeong-mal ma-shi-sseo-yo. geu-ri-go ssa-yo. | A message from Busan: The food is very good, and it's cheap. |  |
+| `2bce46a065` | 내일 비가 와요. 그래서 호텔에 있을 거예요. | nae-il bi-ga wa-yo. geu-rae-seo ho-te-re i-sseul kkeo-ye-yo. | A message from Busan: Tomorrow it will rain, so I'm staying at the hotel. |  |
+| `2b29698938` | 보고 싶어요! | bo-go shi-peo-yo! | A message from Busan: I miss you! |  |
+| `0a8707fce0` | 안녕! 오늘은 어때요? | an-nyeong! o-neu-reun eo-ttae-yo? | A message from Grandma: Hello, my dear! How are you today? |  |
+| `7806992a93` | 엄마가 열이 난다고 했어요. | eom-ma-ga yeo-ri nan-da-go hae-sseo-yo. | A message from Grandma: Your mum says you have a fever. |  |
+| `781c54aa35` | 차 마시고 많이 자요. | cha ma-shi-go ma-ni ja-yo. | A message from Grandma: Drink tea and sleep a lot. |  |
+| `c7798d5375` | 내일은 출근하지 마세요. | nae-i-reun chul-geun-ha-ji ma-se-yo. | A message from Grandma: Don't go to work tomorrow. |  |
+| `88c61562fb` | 빨리 나으세요! 축복합니다! | ppal-li na-eu-se-yo! chuk-ppo-kam-ni-da! | A message from Grandma: Get well soon. God bless you! |  |
+| `0ff1fa19bf` | 어느 날, 지연 씨가 시장에 갔어요. | eo-neu nal, ji-yeon sshi-ga shi-jang-e ga-sseo-yo. | The lost wallet: One day Jiyeon went to the market. |  |
+| `5132e0e061` | 갑자기 말했어요. "지갑이 어디 있어요?" | gap-jja-gi mal-hae-sseo-yo. "ji-ga-bi eo-di i-sseo-yo?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `e7bf95f3ac` | 정말 걱정했어요. | jeong-mal geok-jjeong-hae-sseo-yo. | The lost wallet: She was very worried. |  |
+| `1c22a0e793` | 한 남자가 말했어요. "이거 지갑이에요?" | han nam-ja-ga mal-hae-sseo-yo. "i-geo ji-ga-bi-e-yo?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `53f7a69212` | "네! 고마워요!" 지연 씨가 말했어요. | "ne! go-ma-wo-yo!" ji-yeon sshi-ga mal-hae-sseo-yo. | The lost wallet: “Yes! Thank you!” said Jiyeon. |  |
+| `2d17a974ff` | 결국 정말 기뻤어요. "하나님, 감사합니다!" | gyeol-guk jjeong-mal gi-ppeo-sseo-yo. "ha-na-nim, gam-sa-ham-ni-da!" | The lost wallet: In the end she was happy. “Thank God!” |  |

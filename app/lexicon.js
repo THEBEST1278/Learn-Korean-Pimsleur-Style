@@ -956,3 +956,35 @@ return {
   "엄마는": L("mum (as the topic)", ["mum", "mother"]),
 };
 })();
+
+// Words of the short texts (texts.js).
+Object.assign(window.LEXICON, {
+  "영업": { en: "business, being open", match: ["open"] },
+  "중": { en: "in the middle of, in progress", match: [] },
+  "휴무": { en: "closed, a day off", match: ["closed"] },
+  "많이": { en: "a lot", match: ["a lot"] },
+  "버스에": { en: "on the bus", match: ["on the bus"] },
+  "후에": { en: "after, in (ten minutes)", match: ["in"] },
+  "카페에": { en: "to the café", match: ["the café"] },
+  "시장에": { en: "to the market", match: ["the market"] },
+  "빵하고": { en: "bread and", match: ["bread"] },
+  "우유하고": { en: "milk and", match: ["milk and"] },
+  "계란이": { en: "eggs (with the subject particle)", match: ["eggs"] },
+  "토마토": { en: "tomatoes", match: ["tomatoes"] },
+  "킬로요": { en: "kilos, please", match: [] },
+  "생선은": { en: "fish (as the topic)", match: ["fish"] },
+  "사지": { en: "(don't) buy", match: ["buy"] },
+  "여기는": { en: "here (as the topic)", match: ["here"] },
+  "박물관에": { en: "to the museum", match: ["the museum"] },
+  "음식이": { en: "the food (as the subject)", match: ["the food"] },
+  "호텔에": { en: "at the hotel", match: ["at the hotel"] },
+  "난다고": { en: "(said) that it comes out (열이 난다고: that you have a fever)", match: [] },
+  "출근하지": { en: "(don't) go to work", match: ["go to work"] },
+  "지연": { en: "Jiyeon (a name)", match: ["jiyeon"] },
+  "씨가": { en: "Mr, Ms (after a name, as the subject)", match: [] },
+  "말했어요": { en: "said", match: ["said"] },
+  "지갑이": { en: "the wallet (as the subject)", match: ["wallet"] },
+  "남자가": { en: "a man (as the subject)", match: ["a man"] },
+  "지갑이에요": { en: "it's a wallet", match: ["wallet"] },
+  "기뻤어요": { en: "was happy", match: ["was happy"] },
+});
